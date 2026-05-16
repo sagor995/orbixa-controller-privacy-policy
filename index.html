@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbixa Controller Privacy Policy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            orbBg: "#07101d",
+            orbPanel: "#0f1d33",
+            orbPanel2: "#152a49",
+            orbAccent: "#22c7ff"
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100">
+  <div class="min-h-screen bg-[radial-gradient(circle_at_top,_#132b4a_0%,_#07101d_55%)]">
+    <div class="mx-auto max-w-5xl px-4 py-10 lg:px-8">
+      <header class="rounded-2xl border border-sky-500/30 bg-gradient-to-br from-orbPanel2 to-orbPanel p-6">
+        <p class="inline-flex rounded-full border border-sky-400/40 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-sky-200">
+          Legal
+        </p>
+        <h1 class="mt-3 text-3xl font-bold text-white md:text-4xl">Orbixa Controller Privacy Policy</h1>
+        <p class="mt-3 text-slate-300">Effective date: May 16, 2026</p>
+        <p class="mt-2 text-slate-300">Last updated: May 16, 2026</p>
+      </header>
+
+      <main class="mt-6 space-y-6">
+        <section class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+          <h2 class="text-xl font-semibold text-white">1. Overview</h2>
+          <p class="mt-3 text-slate-300">
+            Orbixa Controller is a mobile controller app used to connect to compatible Unity and Unreal host sessions on local networks.
+            This policy explains what data is processed, how it is used, and your choices.
+          </p>
+        </section>
+
+        <section class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+          <h2 class="text-xl font-semibold text-white">2. Data We Process</h2>
+          <div class="mt-4 overflow-x-auto">
+            <table class="w-full min-w-[680px] border-collapse text-sm">
+              <thead>
+                <tr class="bg-slate-700/50 text-left text-slate-100">
+                  <th class="border border-slate-600 px-3 py-2">Category</th>
+                  <th class="border border-slate-600 px-3 py-2">Examples</th>
+                  <th class="border border-slate-600 px-3 py-2">Purpose</th>
+                </tr>
+              </thead>
+              <tbody class="text-slate-300">
+                <tr>
+                  <td class="border border-slate-700 px-3 py-2">Connection data</td>
+                  <td class="border border-slate-700 px-3 py-2">Host IP, port, session ID, session token, reconnect token</td>
+                  <td class="border border-slate-700 px-3 py-2">Join and maintain game sessions</td>
+                </tr>
+                <tr>
+                  <td class="border border-slate-700 px-3 py-2">Controller input data</td>
+                  <td class="border border-slate-700 px-3 py-2">Button presses, joystick values, quiz answers, motion vectors, timestamps</td>
+                  <td class="border border-slate-700 px-3 py-2">Real-time gameplay control</td>
+                </tr>
+                <tr>
+                  <td class="border border-slate-700 px-3 py-2">Profile data</td>
+                  <td class="border border-slate-700 px-3 py-2">Player name, selected controller mode, basic settings</td>
+                  <td class="border border-slate-700 px-3 py-2">User experience and local persistence</td>
+                </tr>
+                <tr>
+                  <td class="border border-slate-700 px-3 py-2">Diagnostic data</td>
+                  <td class="border border-slate-700 px-3 py-2">Connection state, latency/RTT, local error logs</td>
+                  <td class="border border-slate-700 px-3 py-2">Troubleshooting and reliability</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+          <h2 class="text-xl font-semibold text-white">3. Permissions Used</h2>
+          <ul class="mt-3 list-disc space-y-1 pl-5 text-slate-300">
+            <li>Camera: Used only to scan QR codes for session join.</li>
+            <li>Local network: Used to discover and connect to host sessions on LAN.</li>
+            <li>Motion sensors: Used for motion-based controller profiles.</li>
+          </ul>
+          <p class="mt-3 text-slate-300">Orbixa Controller does not use camera recordings or photo library upload for core operation.</p>
+        </section>
+
+        <section class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+          <h2 class="text-xl font-semibold text-white">4. How Data Is Shared</h2>
+          <p class="mt-3 text-slate-300">
+            Controller packets are sent to the host session you connect to (for example, your Unity or Unreal host).
+            The host operator controls and stores any server-side gameplay/session data.
+          </p>
+          <p class="mt-3 text-slate-300">
+            We do not sell personal data. We do not share your data with third-party advertisers.
+          </p>
+        </section>
+
+        <section class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+          <h2 class="text-xl font-semibold text-white">5. Data Storage and Retention</h2>
+          <ul class="mt-3 list-disc space-y-1 pl-5 text-slate-300">
+            <li>Most app settings are stored locally on your device.</li>
+            <li>Session and input traffic is real-time and sent to your selected host.</li>
+            <li>Retention on host side depends on the host implementation.</li>
+          </ul>
+        </section>
+
+        <section class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+          <h2 class="text-xl font-semibold text-white">6. Security</h2>
+          <p class="mt-3 text-slate-300">
+            We use session IDs/tokens, heartbeat checks, reconnect logic, and packet sequencing to reduce misuse and stale input risks.
+            For cloud and internet deployment, TLS (`wss`) and stronger auth controls should be enabled.
+          </p>
+        </section>
+
+        <section class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+          <h2 class="text-xl font-semibold text-white">7. Children</h2>
+          <p class="mt-3 text-slate-300">
+            Orbixa Controller is intended for general audiences in educational/game contexts.
+            If you operate sessions for children, ensure your host environment and account policies meet local legal requirements.
+          </p>
+        </section>
+
+        <section class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+          <h2 class="text-xl font-semibold text-white">8. Your Choices</h2>
+          <ul class="mt-3 list-disc space-y-1 pl-5 text-slate-300">
+            <li>You can remove local data by uninstalling the app or clearing app storage.</li>
+            <li>You can deny permissions, but some features (QR join, motion control, LAN discovery) may not work.</li>
+            <li>You can disconnect from any session at any time.</li>
+          </ul>
+        </section>
+
+        <section class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+          <h2 class="text-xl font-semibold text-white">9. Changes to This Policy</h2>
+          <p class="mt-3 text-slate-300">
+            We may update this policy to reflect product or legal changes. The latest version will be published with a new "Last updated" date.
+          </p>
+        </section>
+
+        <section class="rounded-2xl border border-slate-700 bg-slate-900/70 p-6">
+          <h2 class="text-xl font-semibold text-white">10. Contact</h2>
+          <p class="mt-3 text-slate-300">For privacy questions, contact:</p>
+          <p class="mt-2 rounded-lg bg-slate-800/70 px-4 py-3 font-mono text-sky-300">privacy@orbixa.com</p>
+          <p class="mt-3 text-xs text-slate-400">
+            Replace this email with your actual support/privacy contact before App Store submission.
+          </p>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
